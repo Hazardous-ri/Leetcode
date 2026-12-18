@@ -18,9 +18,8 @@ I'm currently focused on:
 
 ## 🛠️ Language
 
-- C++
-- python
-- HTML
+- C++ for algorithm problems
+- SQL for database problems
 
 ---
 
@@ -42,10 +41,26 @@ I'm currently focused on:
 
 ## 📂 Repository Structure
 
-Each problem folder contains:
-- Solution Code
-- Problem Statement (README)
-- Automatic sync using LeetHub v2
+```text
+.
+├── 0005-longest-palindromic-substring/
+│   ├── 0005-longest-palindromic-substring.cpp
+│   └── README.md
+├── 0175-combine-two-tables/
+│   ├── 0175-combine-two-tables.sql
+│   └── README.md
+└── README.md
+```
+
+LeetHub v2 creates a directory per accepted problem and syncs its solution and
+problem statement. The topic index below is generated from those directories.
+
+## 🏗️ Architecture
+
+This is a collection of independent judge submissions, not a single executable
+application. Each solution uses the function or class signature expected by its
+problem; the online judge supplies the driver and test cases. There is no shared
+runtime or common build step.
 
 ---
 
