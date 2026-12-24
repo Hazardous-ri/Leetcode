@@ -96,6 +96,7 @@ runtime or common build step.
 | [0048-rotate-image](https://github.com/Hazardous-ri/Leetcode/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/Hazardous-ri/Leetcode/tree/master/0049-group-anagrams) |
 | [0054-spiral-matrix](https://github.com/Hazardous-ri/Leetcode/tree/master/0054-spiral-matrix) |
+| [0055-jump-game](https://github.com/Hazardous-ri/Leetcode/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/Hazardous-ri/Leetcode/tree/master/0056-merge-intervals) |
 | [0064-minimum-path-sum](https://github.com/Hazardous-ri/Leetcode/tree/master/0064-minimum-path-sum) |
 | [0066-plus-one](https://github.com/Hazardous-ri/Leetcode/tree/master/0066-plus-one) |
@@ -402,6 +403,7 @@ runtime or common build step.
 | [0022-generate-parentheses](https://github.com/Hazardous-ri/Leetcode/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Hazardous-ri/Leetcode/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/Hazardous-ri/Leetcode/tree/master/0042-trapping-rain-water) |
+| [0055-jump-game](https://github.com/Hazardous-ri/Leetcode/tree/master/0055-jump-game) |
 | [0064-minimum-path-sum](https://github.com/Hazardous-ri/Leetcode/tree/master/0064-minimum-path-sum) |
 | [0115-distinct-subsequences](https://github.com/Hazardous-ri/Leetcode/tree/master/0115-distinct-subsequences) |
 | [0118-pascals-triangle](https://github.com/Hazardous-ri/Leetcode/tree/master/0118-pascals-triangle) |
@@ -431,6 +433,7 @@ runtime or common build step.
 ## Greedy
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/Hazardous-ri/Leetcode/tree/master/0055-jump-game) |
 | [0409-longest-palindrome](https://github.com/Hazardous-ri/Leetcode/tree/master/0409-longest-palindrome) |
 | [0410-split-array-largest-sum](https://github.com/Hazardous-ri/Leetcode/tree/master/0410-split-array-largest-sum) |
 | [0611-valid-triangle-number](https://github.com/Hazardous-ri/Leetcode/tree/master/0611-valid-triangle-number) |
