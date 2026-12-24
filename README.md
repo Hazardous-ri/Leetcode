@@ -180,6 +180,7 @@ runtime or common build step.
 | [0013-roman-to-integer](https://github.com/Hazardous-ri/Leetcode/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/Hazardous-ri/Leetcode/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/Hazardous-ri/Leetcode/tree/master/0066-plus-one) |
+| [0319-bulb-switcher](https://github.com/Hazardous-ri/Leetcode/tree/master/0319-bulb-switcher) |
 | [0486-predict-the-winner](https://github.com/Hazardous-ri/Leetcode/tree/master/0486-predict-the-winner) |
 | [0523-continuous-subarray-sum](https://github.com/Hazardous-ri/Leetcode/tree/master/0523-continuous-subarray-sum) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Hazardous-ri/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
@@ -778,4 +779,8 @@ runtime or common build step.
 | ------- |
 | [0836-rectangle-overlap](https://github.com/Hazardous-ri/Leetcode/tree/master/0836-rectangle-overlap) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/Hazardous-ri/Leetcode/tree/master/1401-circle-and-rectangle-overlapping) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Hazardous-ri/Leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
