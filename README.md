@@ -185,6 +185,7 @@ runtime or common build step.
 | [0486-predict-the-winner](https://github.com/Hazardous-ri/Leetcode/tree/master/0486-predict-the-winner) |
 | [0523-continuous-subarray-sum](https://github.com/Hazardous-ri/Leetcode/tree/master/0523-continuous-subarray-sum) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Hazardous-ri/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/Hazardous-ri/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/Hazardous-ri/Leetcode/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/Hazardous-ri/Leetcode/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/Hazardous-ri/Leetcode/tree/master/1140-stone-game-ii) |
@@ -517,12 +518,14 @@ runtime or common build step.
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Hazardous-ri/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Hazardous-ri/Leetcode/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [3310-remove-methods-from-project](https://github.com/Hazardous-ri/Leetcode/tree/master/3310-remove-methods-from-project) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/Hazardous-ri/Leetcode/tree/master/0322-coin-change) |
+| [0672-bulb-switcher-ii](https://github.com/Hazardous-ri/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [1096-brace-expansion-ii](https://github.com/Hazardous-ri/Leetcode/tree/master/1096-brace-expansion-ii) |
 | [3310-remove-methods-from-project](https://github.com/Hazardous-ri/Leetcode/tree/master/3310-remove-methods-from-project) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/Hazardous-ri/Leetcode/tree/master/3568-minimum-moves-to-clean-the-classroom) |
@@ -683,6 +686,7 @@ runtime or common build step.
 |  |
 | ------- |
 | [0078-subsets](https://github.com/Hazardous-ri/Leetcode/tree/master/0078-subsets) |
+| [0672-bulb-switcher-ii](https://github.com/Hazardous-ri/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [1386-cinema-seat-allocation](https://github.com/Hazardous-ri/Leetcode/tree/master/1386-cinema-seat-allocation) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/Hazardous-ri/Leetcode/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/Hazardous-ri/Leetcode/tree/master/3568-minimum-moves-to-clean-the-classroom) |
