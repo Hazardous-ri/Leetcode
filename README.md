@@ -171,6 +171,7 @@ runtime or common build step.
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/Hazardous-ri/Leetcode/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Hazardous-ri/Leetcode/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/Hazardous-ri/Leetcode/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/Hazardous-ri/Leetcode/tree/master/3842-toggle-light-bulbs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Hazardous-ri/Leetcode/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Hazardous-ri/Leetcode/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3903-smallest-stable-index-i](https://github.com/Hazardous-ri/Leetcode/tree/master/3903-smallest-stable-index-i) |
@@ -234,6 +235,7 @@ runtime or common build step.
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Hazardous-ri/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Hazardous-ri/Leetcode/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3731-find-missing-elements](https://github.com/Hazardous-ri/Leetcode/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/Hazardous-ri/Leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
@@ -285,6 +287,7 @@ runtime or common build step.
 | [3718-smallest-missing-multiple-of-k](https://github.com/Hazardous-ri/Leetcode/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/Hazardous-ri/Leetcode/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3731-find-missing-elements](https://github.com/Hazardous-ri/Leetcode/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/Hazardous-ri/Leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Matrix
 |  |
 | ------- |
@@ -376,6 +379,7 @@ runtime or common build step.
 | [0844-backspace-string-compare](https://github.com/Hazardous-ri/Leetcode/tree/master/0844-backspace-string-compare) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Hazardous-ri/Leetcode/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3498-reverse-degree-of-a-string](https://github.com/Hazardous-ri/Leetcode/tree/master/3498-reverse-degree-of-a-string) |
+| [3842-toggle-light-bulbs](https://github.com/Hazardous-ri/Leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Prefix Sum
 |  |
 | ------- |
