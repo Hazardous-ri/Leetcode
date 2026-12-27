@@ -210,6 +210,7 @@ runtime or common build step.
 | [3871-count-commas-in-range-ii](https://github.com/Hazardous-ri/Leetcode/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Hazardous-ri/Leetcode/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Hazardous-ri/Leetcode/tree/master/3876-construct-uniform-parity-array-ii) |
+| [3894-traffic-signal-color](https://github.com/Hazardous-ri/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Sorting
 |  |
 | ------- |
@@ -358,6 +359,7 @@ runtime or common build step.
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/Hazardous-ri/Leetcode/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/Hazardous-ri/Leetcode/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Hazardous-ri/Leetcode/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3894-traffic-signal-color](https://github.com/Hazardous-ri/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Counting Sort
 |  |
 | ------- |
@@ -380,6 +382,7 @@ runtime or common build step.
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Hazardous-ri/Leetcode/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3498-reverse-degree-of-a-string](https://github.com/Hazardous-ri/Leetcode/tree/master/3498-reverse-degree-of-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/Hazardous-ri/Leetcode/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Hazardous-ri/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Prefix Sum
 |  |
 | ------- |
