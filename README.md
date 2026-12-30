@@ -348,6 +348,7 @@ runtime or common build step.
 | [1927-sum-game](https://github.com/Hazardous-ri/Leetcode/tree/master/1927-sum-game) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Hazardous-ri/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Hazardous-ri/Leetcode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
+| [2124-check-if-all-as-appears-before-all-bs](https://github.com/Hazardous-ri/Leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Hazardous-ri/Leetcode/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2262-total-appeal-of-a-string](https://github.com/Hazardous-ri/Leetcode/tree/master/2262-total-appeal-of-a-string) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Hazardous-ri/Leetcode/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
